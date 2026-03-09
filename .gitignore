@@ -1,0 +1,44 @@
+# D2D Sales Tracker - Git Ignore
+
+# Configuration files with sensitive data
+config/config.php
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP
+vendor/
+composer.lock
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+
+# Session files
+sessions/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Test files (optional - remove if you want to keep them)
+api/test-*.php
+api/debug-*.php
